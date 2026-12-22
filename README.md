@@ -1,48 +1,136 @@
-# Hi, I'm qwqzy 👋
+<!-- ═══════════════════════════════════════════════════════ -->
+<!--  PIXEL PROFILE :: QwQzy                                -->
+<!-- ═══════════════════════════════════════════════════════ -->
 
-Backend engineer. Building AI agents, APIs, and small libraries in Go & Python.
+<div align="center">
 
-- 📝 Blog: [generalzy.blog.csdn.net](https://generalzy.blog.csdn.net)
-- 🌐 Website: [qwqzy.github.io](https://qwqzy.github.io)
-- 💻 GitHub: [@qwqzy](https://github.com/qwqzy)
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2600&pause=700&color=00FFF9&center=true&vCenter=true&width=700&lines=%3E+PLAYER+1+HAS+ENTERED+THE+ARENA;%3E+QwQzy+%2F%2F+Backend+Engineer;%3E+PRESS+START+TO+CONTINUE" />
 
-## Tech Stack
+```text
+╔══════════════════════════════════════════════════════════════╗
+║  ░█▀▀█ █░░░█ ░█▀▀█ █▀▀█ █░░█  ░█▀▀█ █▀▀█ █▀▀█ █▀▀█ █▀▀█  ║
+║  ░█──█ █▄█▄█ ░█──█ █──█ ▀▄▄▀  ░█▄▄█ █▄▄█ █──█ █──█ █▄▄█  ║
+║  ░█▄▄█ ░▀░▀░ ░█▄▄█ █▄▄█ ▄▀▀▄  ░█─── █──█ █──█ █──█ █──█  ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
-**Languages**  
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+`Backend Engineer  ·  Go & Python  ·  Building small tools & AI agents`
 
-**Backend & APIs**  
-![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square)
-![REST](https://img.shields.io/badge/REST-02569B?style=flat-square)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+</div>
 
-**AI / Agents**  
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat-square)
-![Vector DB](https://img.shields.io/badge/Vector_DB-6E4AFF?style=flat-square)
+---
 
-**Databases & Messaging**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+## ▓▒░ TRAINER CARD / 训练师卡 ░
 
-**DevOps & Tools**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://codetrainer.pepinelli.dev/api/card/QwQzy?name=QwQzy&role=Software%20Eng.&skills=langchain&shine&float&shadow&auto-flip=2&private" alt="CodeTrainerCard" width="460" />
+</p>
 
-## GitHub Stats
+---
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=qwqzy&show_icons=true&theme=transparent&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
+## ▓▒░ PLAYER FILE / 角色档案 ░
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=qwqzy&layout=compact&theme=transparent&hide_border=true)
+```text
+┌──────────────────────────────────────────────┐
+│  QwQzy@github                                │
+│  ─────────────────────────────────────────── │
+│  OS      :  Backend Engineer                 │
+│  Shell   :  Go / Python                      │
+│  Uptime  :  shipping since 2020              │
+│  Focus   :  gRPC · JSON-RPC · AI Agents      │
+│  Repos   :  jsonrpc2 / grpcx / SecurePy /    │
+│             langcode                         │
+└──────────────────────────────────────────────┘
+```
+
+---
+
+## ▓▒░ LANGUAGE SCAN / 语言分布 ░
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=QwQzy&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FFF9&text_color=FFFFFF&langs_count=6" alt="Top Languages" width="460" />
+</p>
+
+---
+
+## ▓▒░ CRT STATUS / 像素状态面板 ░
+
+<p align="center">
+  <img src="https://pixel-profile.vercel.app/api/github-stats?username=QwQzy&theme=crt&screen_effect=true" alt="Pixel Profile CRT" width="460" />
+</p>
+
+---
+
+## ▓▒░ SKILL TREE / 技能树 ░
+
+```text
+                    ┌──────────────┐
+                    │   BACKEND    │
+                    └──────┬───────┘
+           ┌───────────────┼───────────────┐
+           ▼               ▼               ▼
+      ┌────────┐      ┌────────┐      ┌────────┐
+      │   Go   │      │ Python │      │  gRPC  │
+      └────┬───┘      └────┬───┘      └────┬───┘
+           │               │               │
+           ▼               ▼               ▼
+      ┌────────┐      ┌────────┐      ┌────────┐
+      │jsonrpc2│      │SecurePy│      │ grpcx  │
+      └────────┘      └────────┘      └────────┘
+```
+
+---
+
+## ▓▒░ ACHIEVEMENTS / 成就徽章 ░
+
+```text
+╔══════════╗  ╔══════════╗  ╔══════════╗
+║  ★★★★  ║  ║  ★★★★  ║  ║  ★★★★  ║
+║  GO DEV  ║  ║  RPC WIZ ║  ║  AI BOT  ║
+╚══════════╝  ╚══════════╝  ╚══════════╝
+```
+
+---
+
+## ▓▒░ SAVE FILES / 项目存档 ░
+
+| 存档 | 类型 | 一句话描述 |
+|---|---|---|
+| **[jsonrpc2](https://github.com/QwQzy/jsonrpc2)** | Go · 库 | 100% spec-compliant JSON-RPC 2.0 library, ergonomic API |
+| **[grpcx](https://github.com/QwQzy/grpcx)** | Go · 框架 | Lightweight gRPC framework, stripped from go-zero |
+| **[SecurePy](https://github.com/QwQzy/SecurePy)** | Python · 运行时 | Modified CPython runtime for encrypted bytecode execution |
+| **[langcode](https://github.com/QwQzy/langcode)** | CLI · AI | Terminal AI coding agent, one command with `uvx` |
+
+---
+
+## ▓▒░ ACTIVITY LOG / 活动记录 ░
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=QwQzy&bg_color=0a0e14&color=00fff9&line=ff2e97&point=ffb000&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+</p>
+
+---
+
+## ▓▒░ CONTRIBUTION SNAKE / 贡献蛇 ░
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/QwQzy/QwQzy/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/QwQzy/QwQzy/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/QwQzy/QwQzy/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+  </picture>
+</div>
+
+---
+
+## ▓▒░ PRESS START ░
+
+<div align="center">
+
+```text
+  ░▒▓█  GAME SAVED.  PRESS START TO CONTINUE.  █▓▒░
+```
+
+`Made with pixels, caffeine & clean interfaces.`
+
+</div>
