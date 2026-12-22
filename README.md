@@ -53,10 +53,18 @@
 
 ---
 
-## ▓▒░ CRT STATUS / 像素状态面板 ░
+## ▓▒░ PIXEL PASSPORT / 像素护照 ░
 
 <p align="center">
-  <img src="https://pixel-profile.vercel.app/api/github-stats?username=QwQzy&theme=crt&screen_effect=true" alt="Pixel Profile CRT" width="460" />
+  <img src="https://commit-craft.wjz-p.workers.dev/api/card/QwQzy.svg?quote=Backend+Engineer" alt="Player Passport" width="460" />
+</p>
+
+---
+
+## ▓▒░ CONTRIBUTION MAP / 贡献地图 ░
+
+<p align="center">
+  <img src="https://commit-craft.wjz-p.workers.dev/api/map/QwQzy.svg" alt="Contribution Map" width="100%" />
 </p>
 
 ---
@@ -106,7 +114,7 @@
 ## ▓▒░ ACTIVITY LOG / 活动记录 ░
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=QwQzy&bg_color=0a0e14&color=00fff9&line=ff2e97&point=ffb000&area=true&hide_border=true" alt="Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=QwQzy&bg_color=0a0e14&color=00fff9&line=ff2e97&point=ffb000&area=true&hide_border=true" alt="Activity Graph" width="100%" />
 </p>
 
 ---
