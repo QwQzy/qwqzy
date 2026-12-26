@@ -69,48 +69,6 @@
 
 ---
 
-## ▓▒░ SKILL TREE / 技能树 ░
-
-```text
-                    ┌──────────────┐
-                    │   BACKEND    │
-                    └──────┬───────┘
-           ┌───────────────┼───────────────┐
-           ▼               ▼               ▼
-      ┌────────┐      ┌────────┐      ┌────────┐
-      │   Go   │      │ Python │      │  gRPC  │
-      └────┬───┘      └────┬───┘      └────┬───┘
-           │               │               │
-           ▼               ▼               ▼
-      ┌────────┐      ┌────────┐      ┌────────┐
-      │jsonrpc2│      │SecurePy│      │ grpcx  │
-      └────────┘      └────────┘      └────────┘
-```
-
----
-
-## ▓▒░ ACHIEVEMENTS / 成就徽章 ░
-
-```text
-╔══════════╗  ╔══════════╗  ╔══════════╗
-║  ★★★★  ║  ║  ★★★★  ║  ║  ★★★★  ║
-║  GO DEV  ║  ║  RPC WIZ ║  ║  AI BOT  ║
-╚══════════╝  ╚══════════╝  ╚══════════╝
-```
-
----
-
-## ▓▒░ SAVE FILES / 项目存档 ░
-
-| 存档 | 类型 | 一句话描述 |
-|---|---|---|
-| **[jsonrpc2](https://github.com/QwQzy/jsonrpc2)** | Go · 库 | 100% spec-compliant JSON-RPC 2.0 library, ergonomic API |
-| **[grpcx](https://github.com/QwQzy/grpcx)** | Go · 框架 | Lightweight gRPC framework, stripped from go-zero |
-| **[SecurePy](https://github.com/QwQzy/SecurePy)** | Python · 运行时 | Modified CPython runtime for encrypted bytecode execution |
-| **[langcode](https://github.com/QwQzy/langcode)** | CLI · AI | Terminal AI coding agent, one command with `uvx` |
-
----
-
 ## ▓▒░ ACTIVITY LOG / 活动记录 ░
 
 <p align="center">
