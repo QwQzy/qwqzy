@@ -29,14 +29,6 @@
 
 ---
 
-## ▓▒░ LANGUAGE SCAN / 语言分布 ░
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=QwQzy&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FFF9&text_color=FFFFFF&langs_count=6" alt="Top Languages" width="460" />
-</p>
-
----
-
 ## ▓▒░ PIXEL PASSPORT / 像素护照 ░
 
 <p align="center">
