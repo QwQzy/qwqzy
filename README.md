@@ -26,22 +26,6 @@
   <img src="https://codetrainer.pepinelli.dev/api/card/QwQzy?name=QwQzy&role=Software%20Eng.&skills=langchain&shine&float&shadow&auto-flip=2&private" alt="CodeTrainerCard" width="460" />
 </p>
 
----
-
-## ▓▒░ PLAYER FILE / 角色档案 ░
-
-```text
-┌──────────────────────────────────────────────┐
-│  QwQzy@github                                │
-│  ─────────────────────────────────────────── │
-│  OS      :  Backend Engineer                 │
-│  Shell   :  Go / Python                      │
-│  Uptime  :  shipping since 2020              │
-│  Focus   :  gRPC · JSON-RPC · AI Agents      │
-│  Repos   :  jsonrpc2 / grpcx / SecurePy /    │
-│             langcode                         │
-└──────────────────────────────────────────────┘
-```
 
 ---
 
